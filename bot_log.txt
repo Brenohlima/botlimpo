@@ -1,0 +1,23 @@
+Tentando iniciar o bot em 29/08/2025 10:59:28,85 
+[BOOT] {
+  cwd: 'C:\\Users\\lucas\\Downloads\\bot6',
+  fileDir: '/C:/Users/lucas/Downloads/bot6/'
+}
+[AUTO-CLEAR] Próxima execução em ~60 min
+[SCHEDULER] Mensagem agendada para 06:00 (America/Sao_Paulo)
+[SCHEDULER] Mensagem agendada para 08:30 (America/Sao_Paulo)
+[SCHEDULER] Mensagem agendada para 11:00 (America/Sao_Paulo)
+[SCHEDULER] Mensagem agendada para 13:30 (America/Sao_Paulo)
+[SCHEDULER] Mensagem agendada para 16:00 (America/Sao_Paulo)
+[SCHEDULER] Mensagem agendada para 18:30 (America/Sao_Paulo)
+[SCHEDULER] Mensagem agendada para 19:30 (America/Sao_Paulo)
+[SCHEDULER] Ativado via SCHEDULER_ENABLED=true
+Inicializando o BOT na versão v2.10.0...
+[BOT] ✓ Obteve dados do BOT
+[ENV] A API do ACRCloud ainda não foi configurada corretamente
+[ENV] A API do DEEPGRAM ainda não foi configurada
+[DONO] ✓ Número do DONO configurado.
+[GRUPOS] ✓ Todos os grupos foram carregados e atualizados.
+[SERVIDOR] ✓ Servidor iniciado!
+[1;31m~[1;37m> [PRIVADO - INFO] 29/08 10:59:46 .menu de Breno  (2.02s)
+Mensagem enviada com sucesso: [object Object]

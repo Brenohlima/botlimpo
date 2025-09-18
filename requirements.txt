@@ -1,0 +1,7 @@
+discord.py==2.3.2
+schedule==1.2.0
+mercadopago==2.2.0
+qrcode==7.4.2
+pillow==10.0.0
+python-dotenv==1.0.0
+requests==2.31.0
